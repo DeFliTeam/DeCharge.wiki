@@ -12,7 +12,6 @@ Contact unit components
     one contact block with spring-loaded contacts and wire with XT60 connector;
     one adjustable mount made of aluminum/carbon.
 
-![](<a href="https://ibb.co/Tgk9F1X"><img src="https://i.ibb.co/x7DxRYv/f5402a9-P1000424.jpg" alt="f5402a9-P1000424" border="0"></a>)
 
 Compact charging platform installation
 
